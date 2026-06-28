@@ -1,0 +1,57 @@
+[
+  {
+    "id": "U001",
+    "name": "Alpha Squad",
+    "type": "infantry",
+    "faction": "friendly",
+    "position": { "x": 100, "y": 150, "z": 0 },
+    "strength": 12,
+    "status": "combat_ready",
+    "morale": 95,
+    "equipment": ["assault_rifle", "grenade", "armor", "comms"]
+  },
+  {
+    "id": "U002",
+    "name": "Bravo Team",
+    "type": "reconnaissance",
+    "faction": "friendly",
+    "position": { "x": 200, "y": 100, "z": 0 },
+    "strength": 8,
+    "status": "deployed",
+    "morale": 88,
+    "equipment": ["sniper_rifle", "thermal_scope", "drone"]
+  },
+  {
+    "id": "U003",
+    "name": "Charlie Armor",
+    "type": "tank",
+    "faction": "friendly",
+    "position": { "x": 150, "y": 200, "z": 0 },
+    "strength": 3,
+    "status": "combat_ready",
+    "morale": 92,
+    "equipment": ["main_gun", "armor_plating", "thermal_camera"]
+  },
+  {
+    "id": "E001",
+    "name": "Enemy Battalion",
+    "type": "infantry",
+    "faction": "enemy",
+    "position": { "x": 400, "y": 300, "z": 0 },
+    "strength": 25,
+    "status": "active",
+    "morale": 70,
+    "equipment": ["assault_rifle", "mg", "armor"]
+  },
+  {
+    "id": "E002",
+    "name": "Enemy Air Defense",
+    "type": "artillery",
+    "faction": "enemy",
+    "position": { "x": 500, "y": 250, "z": 20 },
+    "strength": 4,
+    "status": "active",
+    "morale": 75,
+    "equipment": ["radar", "missile_launcher"]
+  }
+]

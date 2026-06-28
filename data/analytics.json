@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-06-20",
+    "missionsCompleted": 3,
+    "unitsDeployed": 24,
+    "averageAccuracy": 87,
+    "responseTime": 2.3,
+    "damageAssessment": 12
+  },
+  {
+    "date": "2026-06-21",
+    "missionsCompleted": 4,
+    "unitsDeployed": 28,
+    "averageAccuracy": 89,
+    "responseTime": 2.1,
+    "damageAssessment": 8
+  },
+  {
+    "date": "2026-06-22",
+    "missionsCompleted": 5,
+    "unitsDeployed": 32,
+    "averageAccuracy": 91,
+    "responseTime": 1.9,
+    "damageAssessment": 5
+  },
+  {
+    "date": "2026-06-23",
+    "missionsCompleted": 3,
+    "unitsDeployed": 26,
+    "averageAccuracy": 88,
+    "responseTime": 2.4,
+    "damageAssessment": 10
+  },
+  {
+    "date": "2026-06-24",
+    "missionsCompleted": 6,
+    "unitsDeployed": 35,
+    "averageAccuracy": 92,
+    "responseTime": 1.8,
+    "damageAssessment": 3
+  },
+  {
+    "date": "2026-06-25",
+    "missionsCompleted": 4,
+    "unitsDeployed": 30,
+    "averageAccuracy": 90,
+    "responseTime": 2.2,
+    "damageAssessment": 7
+  },
+  {
+    "date": "2026-06-26",
+    "missionsCompleted": 2,
+    "unitsDeployed": 18,
+    "averageAccuracy": 93,
+    "responseTime": 1.7,
+    "damageAssessment": 2
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "M001",
+    "name": "Operation Nexus",
+    "objective": "Secure strategic checkpoint and establish perimeter defense",
+    "location": "Northern Sector - Grid Reference 42°N 71°W",
+    "duration": 180,
+    "priority": "critical",
+    "type": "offensive",
+    "status": "active",
+    "progress": 45,
+    "units": 12,
+    "threats": 3,
+    "startTime": "2026-06-26T10:00:00Z",
+    "endTime": "2026-06-26T13:00:00Z"
+  },
+  {
+    "id": "M002",
+    "name": "Operation Skywatch",
+    "objective": "Conduct aerial reconnaissance and threat assessment",
+    "location": "Central Sector - Grid Reference 40°N 73°W",
+    "duration": 120,
+    "priority": "high",
+    "type": "reconnaissance",
+    "status": "planning",
+    "progress": 20,
+    "units": 8,
+    "threats": 1,
+    "startTime": "2026-06-26T14:00:00Z",
+    "endTime": "2026-06-26T16:00:00Z"
+  },
+  {
+    "id": "M003",
+    "name": "Operation Stronghold",
+    "objective": "Defensive fortification and supply line protection",
+    "location": "Southern Sector - Grid Reference 38°N 75°W",
+    "duration": 240,
+    "priority": "medium",
+    "type": "defensive",
+    "status": "completed",
+    "progress": 100,
+    "units": 15,
+    "threats": 0,
+    "startTime": "2026-06-25T08:00:00Z",
+    "endTime": "2026-06-25T12:00:00Z"
+  },
+  {
+    "id": "M004",
+    "name": "Operation Pathfinder",
+    "objective": "Route optimization and rapid deployment protocol",
+    "location": "Eastern Sector - Grid Reference 41°N 70°W",
+    "duration": 90,
+    "priority": "medium",
+    "type": "logistics",
+    "status": "planned",
+    "progress": 0,
+    "units": 6,
+    "threats": 0,
+    "startTime": "2026-06-26T18:00:00Z",
+    "endTime": "2026-06-26T19:30:00Z"
+  }
+]
